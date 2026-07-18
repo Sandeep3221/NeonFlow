@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Ensure responsive scaling and prevent zoom on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>NeonFlow V2</title>
+  </head>
+  <body>
+    <!-- UI Overlay for Startup & Errors -->
+    <div id="ui-layer" class="ui-layer">
+      <h1 class="title">NEONFLOW</h1>
+      <div id="status-text" class="status-text"></div>
+      <button id="btn-start" class="btn">ENTER EXPERIENCE</button>
+      <button id="btn-retry" class="btn hidden">RETRY</button>
+    </div>
+    
+    <video id="webcam" playsinline autoplay muted></video>
+    <canvas id="canvas"></canvas>
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
